@@ -1,0 +1,10 @@
+C:\VsCodeProjects\solana\basics\target\debug\deps\solana_instruction-24a4597781748069.d: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\account_meta.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\error.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\syscalls.rs
+
+C:\VsCodeProjects\solana\basics\target\debug\deps\libsolana_instruction-24a4597781748069.rlib: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\account_meta.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\error.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\syscalls.rs
+
+C:\VsCodeProjects\solana\basics\target\debug\deps\libsolana_instruction-24a4597781748069.rmeta: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\account_meta.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\error.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\syscalls.rs
+
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\lib.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\account_meta.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\error.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\solana-instruction-2.3.0\src\syscalls.rs:

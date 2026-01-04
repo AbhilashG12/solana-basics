@@ -1,0 +1,1 @@
+{"rustc":11488545826576310775,"features":"[]","declared_features":"[\"stable_deref_trait\"]","target":13163519461528117619,"profile":15657897354478470176,"path":17482206994731723194,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug\\.fingerprint\\memmap2-cb90be39b941551a\\dep-lib-memmap2","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}

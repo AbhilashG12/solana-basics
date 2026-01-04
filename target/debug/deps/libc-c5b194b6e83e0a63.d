@@ -1,0 +1,11 @@
+C:\VsCodeProjects\solana\basics\target\debug\deps\libc-c5b194b6e83e0a63.d: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\macros.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\primitives.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\mod.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\msvc\mod.rs
+
+C:\VsCodeProjects\solana\basics\target\debug\deps\liblibc-c5b194b6e83e0a63.rlib: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\macros.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\primitives.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\mod.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\msvc\mod.rs
+
+C:\VsCodeProjects\solana\basics\target\debug\deps\liblibc-c5b194b6e83e0a63.rmeta: C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\lib.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\macros.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\primitives.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\mod.rs C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\msvc\mod.rs
+
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\lib.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\macros.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\primitives.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\mod.rs:
+C:\Users\abhil\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\libc-0.2.173\src\windows\msvc\mod.rs:
